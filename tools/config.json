@@ -1,0 +1,33 @@
+{
+ "n": 3894,
+ "name": "Accessible Transport Guide",
+ "function": "interactive guide to accessible transport good practices with examples and frequently asked questions",
+ "palette": "#fdba74",
+ "layout": "bench",
+ "port": 38940,
+ "defaults": [
+  16.0,
+  43.0,
+  20.0,
+  10.0
+ ],
+ "result": [
+  688.0,
+  46.0,
+  0.62,
+  11.47
+ ],
+ "inputs": [
+  "Guide topics",
+  "Minutes per topic",
+  "Frequently asked questions",
+  "Worked examples"
+ ],
+ "outputs": [
+  "Reading time (min)",
+  "Topics + FAQs + examples",
+  "Examples per topic",
+  "Reading time (hours)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M34 28 h24 a10 10 0 1 1 12 0 h24 v24 a10 10 0 1 0 0 12 v28 H34Z\" fill=\"none\" stroke=\"#fdba74\" stroke-width=\"7\"/></svg>"
+}

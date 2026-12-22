@@ -1,0 +1,10 @@
+name: ara3894
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Accessible Transport Guide — interactive guide to accessible transport good practices with examples and frequently asked questions (ARA 3894, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3894:
+    main: src/main.cr
